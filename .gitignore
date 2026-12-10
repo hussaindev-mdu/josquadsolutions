@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.log
+.vite
+.impeccable/review
+# raw source frames are not shipped (optimized WebP lives in public/frames)
+/raw-frames
+/*-frames/
+qa-screenshots

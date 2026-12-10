@@ -1,0 +1,77 @@
+/* Mirrors DESIGN.md. Font URLs are root-relative; Vite prefixes the deploy base at build. */
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/InstrumentSerif-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-var.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --base: #0a0a0a;
+  --surface: #111111;
+  --elevated: #1a1a1a;
+  --hairline: rgba(255, 255, 255, 0.08);
+  --hairline-strong: rgba(255, 255, 255, 0.16);
+  --text: #f5f5f0;
+  --text-70: rgba(245, 245, 240, 0.8);
+  --secondary: #a3a39d;
+  --gold: #ffb800;
+  --ivory: #f4efe6;
+  --ink: #0a0a0a;
+  --ink-secondary: #5e5a52;
+  --ink-hairline: rgba(10, 10, 10, 0.12);
+  --error: #ff7a66;
+  --error-ink: #b3261e;
+
+  --f-display: 'Clash Display', 'Inter Tight', 'Inter', system-ui, sans-serif;
+  --f-serif: 'Instrument Serif', Georgia, serif;
+  --f-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --t-hero: clamp(2.5rem, 6vw, 5.75rem);
+  --t-page: clamp(2.5rem, 5.4vw, 5rem);
+  --t-section: clamp(1.875rem, 3.4vw, 3.25rem);
+  --t-statement: clamp(1.5rem, 2.9vw, 2.625rem);
+  --t-list: clamp(1.25rem, 2.1vw, 1.875rem);
+  --t-lead: clamp(1.0625rem, 1.25vw, 1.1875rem);
+
+  --wrap-max: 1440px;
+  --margin: clamp(1.25rem, 4vw, 4rem);
+  --gutter: clamp(1.25rem, 2.2vw, 2rem);
+  --section-y: clamp(4rem, 7vw, 7rem);
+  --nav-h: 96px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.87, 0, 0.13, 1);
+
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
+  color-scheme: dark;
+}
+
+@media (max-width: 899px) {
+  :root {
+    --nav-h: 84px;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "count": 96,
+  "sourceCount": 190,
+  "step": 2,
+  "desktop": {
+    "width": 1280,
+    "height": 720,
+    "quality": 66,
+    "bytes": 11920082
+  },
+  "mobile": {
+    "width": 640,
+    "height": 800,
+    "quality": 56,
+    "bytes": 4980208
+  },
+  "pattern": "frame_{index}.webp",
+  "pad": 4
+}
