@@ -1,28 +1,28 @@
 /* Mirrors DESIGN.md. Font URLs are root-relative; Vite prefixes the deploy base at build. */
 @font-face {
   font-family: 'Clash Display';
-  src: url('/fonts/ClashDisplay-500.woff2') format('woff2');
+  src: url('/josquadsolutions/fonts/ClashDisplay-500.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Clash Display';
-  src: url('/fonts/ClashDisplay-600.woff2') format('woff2');
+  src: url('/josquadsolutions/fonts/ClashDisplay-600.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Instrument Serif';
-  src: url('/fonts/InstrumentSerif-Italic.woff2') format('woff2');
+  src: url('/josquadsolutions/fonts/InstrumentSerif-Italic.woff2') format('woff2');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: 'Inter';
-  src: url('/fonts/Inter-var.woff2') format('woff2');
+  src: url('/josquadsolutions/fonts/Inter-var.woff2') format('woff2');
   font-weight: 400 600;
   font-style: normal;
   font-display: swap;

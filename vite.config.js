@@ -3,9 +3,8 @@ import react from '@vitejs/plugin-react'
 import fs from 'node:fs'
 import path from 'node:path'
 
-// ⚠️ Set this to your GitHub repository name (the site is served at
-// https://<username>.github.io/<REPO_NAME>/). One-line change.
-const REPO_NAME = 'YOUR-REPO-NAME'
+// The repository is served at https://hussaindev-mdu.github.io/josquadsolutions/.
+const REPO_NAME = 'josquadsolutions'
 
 // GitHub Pages SPA fallback: serve index.html for unknown routes via 404.html.
 function spaFallback() {
